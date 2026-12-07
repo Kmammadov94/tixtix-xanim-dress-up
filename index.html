@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tıx-tıx Xanım: Dress &amp; Impress — SadPocket Games</title>
+  <style>
+    :root {
+      --bg: #fdf4f9;
+      --card: #ffffff;
+      --text: #2d1836;
+      --muted: #6c5377;
+      --accent: #d6336c;
+      --accent-dark: #b02555;
+      --gold: #e5a22e;
+      --border: #f0d7e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #fdebf4 0%, #f5ecfa 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 18px 48px rgba(96, 36, 86, 0.10);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #fbe4ef;
+      color: var(--accent-dark);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
+      line-height: 1.2;
+    }
+    p {
+      margin: 0 auto 24px;
+      max-width: 540px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      background: #f6edf8;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">SadPocket Games</div>
+    <h1>Tıx-tıx Xanım: Dress &amp; Impress</h1>
+    <p>
+      Style Tıx-tıx Xanım in 28+ outfits, hairstyles, and accessories, play fun
+      mini-games to earn gold, and capture your favorite looks in the photo studio!
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sadpocketgames.tixtix" target="_blank" rel="noopener noreferrer">
+        Get it on Google Play
+      </a>
+      <a class="btn btn-secondary" href="./privacy-policy.html">
+        Privacy Policy
+      </a>
+    </div>
+    <footer>
+      <div>Developer: <strong>SadPocket Games</strong></div>
+      <div style="margin-top: 6px;">
+        Contact: <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
